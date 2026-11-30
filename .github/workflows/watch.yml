@@ -40,7 +40,7 @@ jobs:
           config = {
               "api": {
                   # public key embedded in the Business France website
-                  "search_url": "https://civiweb-api-prd.azurewebsites.net/api/Offers/search",
+                  "search_url": "https://api-mon-vie-via.businessfrance.fr/api/Offers/search",
                   "api_key": "l+KwpoLPiXlsjxNT/NQ2iOFz8+iuygxAODs9FeAEWYM=",
               },
               "scraping": {
