@@ -1073,3 +1073,4 @@
 {"timestamp": "2026-12-07T13:07:24+01:00", "scraped": 400, "new": 4, "relevant": 0, "stored": 549, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 1.6, "relevance_time": 2.8, "total_time": 4.4, "errors": 0}
 {"timestamp": "2026-12-07T14:07:28+01:00", "scraped": 400, "new": 2, "relevant": 0, "stored": 551, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 2.3, "relevance_time": 4.2, "total_time": 6.6, "errors": 0}
 {"timestamp": "2026-12-07T15:07:27+01:00", "scraped": 400, "new": 2, "relevant": 0, "stored": 553, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 1.7, "relevance_time": 1.0, "total_time": 2.8, "errors": 0}
+{"timestamp": "2026-12-07T16:07:23+01:00", "scraped": 400, "new": 1, "relevant": 0, "stored": 554, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 2.1, "relevance_time": 0.6, "total_time": 2.8, "errors": 0}
