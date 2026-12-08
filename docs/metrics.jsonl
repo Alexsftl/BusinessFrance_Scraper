@@ -1079,3 +1079,4 @@
 {"timestamp": "2026-12-07T19:07:52+01:00", "scraped": 400, "new": 1, "relevant": 0, "stored": 563, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 3.1, "relevance_time": 26.0, "total_time": 29.2, "errors": 0}
 {"timestamp": "2026-12-07T20:07:22+01:00", "scraped": 200, "new": 0, "relevant": 0, "stored": 563, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 1.1, "relevance_time": 0.0, "total_time": 1.2, "errors": 0}
 {"timestamp": "2026-12-08T08:07:28+01:00", "scraped": 400, "new": 1, "relevant": 0, "stored": 504, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 1.9, "relevance_time": 5.2, "total_time": 7.1, "errors": 0}
+{"timestamp": "2026-12-08T09:07:27+01:00", "scraped": 400, "new": 3, "relevant": 0, "stored": 507, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 2.9, "relevance_time": 1.8, "total_time": 4.8, "errors": 0}
