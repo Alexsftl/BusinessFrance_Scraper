@@ -1098,3 +1098,4 @@
 {"timestamp": "2026-12-09T12:07:27+01:00", "scraped": 400, "new": 6, "relevant": 0, "stored": 507, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 3.0, "relevance_time": 3.8, "total_time": 6.7, "errors": 0}
 {"timestamp": "2026-12-09T13:07:24+01:00", "scraped": 400, "new": 3, "relevant": 0, "stored": 510, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 1.8, "relevance_time": 2.3, "total_time": 4.1, "errors": 0}
 {"timestamp": "2026-12-09T14:07:22+01:00", "scraped": 400, "new": 1, "relevant": 0, "stored": 511, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 2.3, "relevance_time": 0.7, "total_time": 3.0, "errors": 0}
+{"timestamp": "2026-12-09T15:07:27+01:00", "scraped": 400, "new": 2, "relevant": 0, "stored": 513, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 2.7, "relevance_time": 2.3, "total_time": 5.0, "errors": 0}
