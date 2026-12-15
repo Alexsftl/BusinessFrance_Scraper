@@ -179,6 +179,16 @@
     "startBroadcastDate": "2026-12-15",
     "relevancy_check": "not_relevant"
   },
+  "248972": {
+    "organizationName": "JEMA FRANCE",
+    "missionTitle": "Software Project Engineer (H/F)",
+    "cityName": "OTTIGNIES",
+    "countryName": "BELGIQUE",
+    "missionDescription": "CONTEXTE\nAlpha Innovations, société du groupe CE+T, conçoit des solutions de conversion d'énergie et des logiciels de monitoring, de supervision et de contrôle intelligent d'infrastructures énergétiques critiques : dépôts de bus électriques, parkings équipés de bornes de recharge, sites multi-actifs. Dans un contexte de forte croissance des déploiements en Belgique, aux Pays-Bas et en France, nous renforçons notre équipe logicielle.\n\nMISSIONS\nRattaché(e) au Chief Innovation Officer, vous intervenez sur tout le cycle logiciel, de l'analyse du besoin au déploiement sur site :\n- Conception et développement : traduire les besoins fonctionnels et techniques en solutions logicielles robustes, faire évoluer l'architecture et développer de nouvelles fonctionnalités.\n- Monitoring et contrôle : développer des fonctions de supervision et de pilotage d'équipements, intégrer des protocoles industriels et des systèmes tiers, traiter et visualiser les données, contribuer à la plateforme de gestion centralisée des équipements.\n- Qualité : écrire et exécuter les tests unitaires, d'intégration et fonctionnels, corriger les anomalies, garantir la robustesse, la performance et la sécurité.\n- Déploiement sur site : suivre la mise en service jusqu'à la recette chez les clients, faire le lien avec les équipes projet et les exploitants, coordonner les correctifs.\n- Travail en équipe et innovation : collaborer avec les ingénieurs électronique et électromécanique, participer aux revues de conception, à la veille technologique et aux projets de prototypage.\n- Documentation et maintenance des solutions développées.",
+    "missionProfile": "- Diplômé(e) d'une école d'ingénieurs ou d'un master en informatique, génie logiciel ou équivalent\n- Maîtrise de C# et de Python\n- Bonnes bases en architecture applicative, bases de données et traitement de flux de données\n- Notions d'électricité et d'énergie (kW, kWh, tension, courant, flux énergétiques)\n- Un plus : protocoles industriels (Modbus, OCPP, MQTT), systèmes distribués, solutions de monitoring\n- Esprit analytique, curiosité, autonomie, rigueur et pragmatisme ; à l'aise dans une PME avec de nombreux interlocuteurs techniques et des déplacements sur sites clients\n- Français courant et anglais professionnel ; le néerlandais est un plus",
+    "startBroadcastDate": "2026-12-15",
+    "relevancy_check": "not_relevant"
+  },
   "249465": {
     "organizationName": "ISITEC INTERNATIONAL",
     "missionTitle": "Assistant(e) Chef de projet technique – Robotique mobile & automatisme industriel (H/F)",
