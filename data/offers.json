@@ -1,4 +1,14 @@
 {
+  "245236": {
+    "organizationName": "CLEEVEN ND",
+    "missionTitle": "INGENIEUR AUTOMATICIEN H/F (H/F)",
+    "cityName": "STOCKHOLM",
+    "countryName": "SUEDE",
+    "missionDescription": "Vos responsabilités\n\nVotre rôle, à dominante technique, consistera à développer des machines spéciales innovantes, conçues sur la base des cahiers des charges clients.\n\nVous intégrerez une équipe projet multiculturelle et pluridisciplinaire (mécanique, électricité, automatisme) et interviendrez sur l’ensemble du cycle projet, de la programmation à la mise en service chez le client.\n\nVous serez amené(e) à :\n\nAnalyser les besoins des clients et rédiger les cahiers des charges fonctionnels.\n\nConcevoir et développer des programmes d’automates (Siemens, Schneider, Rockwell, etc.).\n\nRéaliser la mise en service des installations sur site (tests, réglages, validation).\n\nAssurer le suivi technique et la maintenance des systèmes automatisés.\n\nProduire la documentation technique associée.\n\nFormer les utilisateurs finaux aux solutions déployées.",
+    "missionProfile": "Descriptif\nDe formation Bac +5, ingénieur automatisme, informatique industrielle ou équivalent, vous aimez relever les challenges, êtes rigoureux, résistant au stress, doté d’une forte énergie. Vous représentez Cleeven chez nos clients, et êtes porteur de notre image.\n\nVous souhaitez mettre à profit votre culture technique dans un environnement international prônant la performance et la réussite.\n\nVous disposez d’une expérience en milieu industriel sur des sujets similaires.\n\nVous mettrez en œuvre vos compétences et connaissances suivantes requises :\n\nAnalyse Fonctionnelle\n\nRédaction de spécifications\n\nProgrammation PLC / Supervision\n\nMise en service",
+    "startBroadcastDate": "2026-12-16",
+    "relevancy_check": "not_relevant"
+  },
   "249564": {
     "organizationName": "WAGA ENERGY",
     "missionTitle": "VIE Proposal Engineer (H/F)",
@@ -2009,6 +2019,26 @@
     "startBroadcastDate": "2026-12-10",
     "relevancy_check": "not_relevant"
   },
+  "249010": {
+    "organizationName": "ALTEN",
+    "missionTitle": "Methods Engineer – Machining / Industrialisation (H/F)",
+    "cityName": "LIEGE",
+    "countryName": "BELGIQUE",
+    "missionDescription": "Your responsibilities : \n\n- Write and optimise CNC programmes for turning and milling\n- Industrialise new rotating parts: process definition, cutting parameters, tooling\n- Analyse and solve machining issues: vibration, dimensional variation, tool andspindle wear\n- Create CAM documentation and machining process sheets\n- Support production and take part in line automation projects",
+    "missionProfile": "- Minimum 3 years (work-study / apprenticeship and internships included)\n- Writing CNC programmes (turning and/or milling) and getting them running onreal machines, in a production or industrialisation environment\n- Master's degree in mechanical / manufacturing engineering\n- ISO G-code written by hand (G40/41, G70/71, G90/91, M3/M4/M6, tool offsets)\n- CAM: CATIA V5 or Siemens NX on real parts\n- Cutting parameters for titanium, nickel alloys, stainless steel\n- Technical drawing reading and GD&T\n- Fluent French and English (C1)",
+    "startBroadcastDate": "2026-12-10",
+    "relevancy_check": "not_relevant"
+  },
+  "249009": {
+    "organizationName": "ALTEN",
+    "missionTitle": "Quality Engineer - Aerospace (H/F)",
+    "cityName": "LIEGE",
+    "countryName": "BELGIQUE",
+    "missionDescription": "Your responsibilities : \n\n- Manage supplier quality: audits, action plans, supplier performance follow-up\n- Run APQP on new parts and new suppliers\n- Carry out and review first article inspections (FAI EN 9102)\n- Handle non-conformities and lead root cause analysis\n- Support production and the design office on derogations\n- Follow quality KPIs and report to quality management",
+    "missionProfile": "- Minimum 3 years (work-study / apprenticeship and internships included)\n- Product or supplier quality in a regulated industry: aerospace, defence orautomotive tier 1\n- Master's degree in engineering (mechanical, materials or industrial)\n- EN 9100 / AS9100, APQP, FAI EN 9102\n- Root cause analysis on real cases (8D, QRQC, Ishikawa, 5 Why)\n- Technical drawing reading and GD&T\n- Excel / PowerPoint\n- Fluent French and English (C1)",
+    "startBroadcastDate": "2026-12-10",
+    "relevancy_check": "not_relevant"
+  },
   "249288": {
     "organizationName": "CNH INDUSTRIAL FRANCE",
     "missionTitle": "Commercial Rotation Program (H/F)",
@@ -3458,6 +3488,16 @@
     "missionProfile": "What are we looking for ?\nA Master's degree in Computer Science, Artificial Intelligence, Data Science, Engineering or a related field.\nExperience in AI/ML engineering, including the development and deployment of AI solutions.\nStrong programming skills in Python.\nGood knowledge of Machine Learning, Deep Learning, NLP, LLMs, RAG and anomaly detection.\nExperience with Azure, Docker, Kubernetes and CI/CD is an asset.\nFamiliarity with Linux environments and MLOps practices.\nStrong analytical and problem-solving skills.\nAutonomous, proactive and comfortable working in a multidisciplinary R&D environment.",
     "startBroadcastDate": "2026-12-07",
     "relevancy_check": "relevant"
+  },
+  "248831": {
+    "organizationName": "IKOS CONSULTING",
+    "missionTitle": "Business Development Engineer (H/F)",
+    "cityName": "LAUSANNE",
+    "countryName": "SUISSE",
+    "missionDescription": "As part of the continued development of IKOS Group's activities in Lausanne, we are looking for a motivated, charismatic, and driven Business Development Engineer with a strong entrepreneurial mindset.\r\nYou studied engineering, but you don’t necessarily see yourself in a purely technical career? This could be the opportunity for you. Build a career where engineering meets business development, recruitment, and management, combining your technical mindset with people skills and an entrepreneurial approach.\r\nYou will play an active role in expanding our presence in the Swiss market, developing relationships with key industry players, and progressively building and managing your own team of engineering consultants.\r\n\r\n💼 Your Role\r\n\r\nYour main objective will be to strengthen IKOS' presence in Lausanne by understanding our clients' technical challenges and providing them with engineering solutions tailored to their needs.\r\nWorking closely with the Country Manager, you will be responsible for:\r\n•\tDeveloping and maintaining relationships with clients and prospects (cold calling, in person meetings, emails)\r\n•\tIdentifying new business opportunities within the Swiss market\r\n•\tUnderstanding clients' technical and organizational needs and proposing the right engineering expertise/solution\r\n•\tRecruiting and building a team of talented engineering consultants, which will be a key focus during the first stage of the role\r\n•\tGradually taking on greater commercial, recruitment, and managerial responsibilities\r\n•\tAs your activity grows, you will progressively take responsibility for the commercial strategy (followed by your Director) and recruitment of skilled engineers that will reply at the client's need. \r\nSome travel will be required to meet clients, prospects, and consultants.",
+    "missionProfile": "• You hold a Master’s degree in Engineering (Industrial, mechanical, electrical, management) or a related field. Please note that this is a mandatory requirement, and applications that do not meet this criterion will not be considered.\n•\tYou have a strong entrepreneurial mindset and are motivated by the idea of developing your own activity\n•\tYou ideally have previous professional experience in industry, with exposure to transportation, energy, engineering, or consulting considered an asset\n•\tYou are interested in a role combining business development, recruitment, technological innovation, and management\n•\tYou are proactive, results-oriented, and comfortable taking ownership\n•\tYou are a team player, curious, adaptable, and eager to learn quickly\n•\tYou have strong communication and interpersonal skills\n•\tYou are comfortable managing several priorities simultaneously\n•\tYou have full professional proficiency in English, French, and German (BIG PLUS!), enabling you to communicate confidently in both technical and commercial environments",
+    "startBroadcastDate": "2026-12-07",
+    "relevancy_check": "not_relevant"
   },
   "249123": {
     "organizationName": "ASF ACT DIGITAL",
