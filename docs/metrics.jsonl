@@ -1155,3 +1155,4 @@
 {"timestamp": "2026-12-15T18:07:35+01:00", "scraped": 400, "new": 3, "relevant": 0, "stored": 513, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 3.3, "relevance_time": 7.2, "total_time": 10.5, "errors": 0}
 {"timestamp": "2026-12-15T19:07:25+01:00", "scraped": 200, "new": 0, "relevant": 0, "stored": 513, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 0.9, "relevance_time": 0.0, "total_time": 0.9, "errors": 0}
 {"timestamp": "2026-12-15T20:07:19+01:00", "scraped": 200, "new": 0, "relevant": 0, "stored": 513, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 1.0, "relevance_time": 0.0, "total_time": 1.0, "errors": 0}
+{"timestamp": "2026-12-16T08:07:49+01:00", "scraped": 400, "new": 10, "relevant": 0, "stored": 483, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 1.7, "relevance_time": 24.3, "total_time": 26.0, "errors": 0}
