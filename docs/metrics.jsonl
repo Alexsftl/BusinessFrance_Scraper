@@ -1176,3 +1176,4 @@
 {"timestamp": "2026-12-17T13:07:39+01:00", "scraped": 400, "new": 8, "relevant": 0, "stored": 493, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 1.8, "relevance_time": 14.7, "total_time": 16.5, "errors": 0}
 {"timestamp": "2026-12-17T14:07:54+01:00", "scraped": 400, "new": 4, "relevant": 1, "stored": 497, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 1.9, "relevance_time": 12.3, "total_time": 15.5, "errors": 0}
 {"timestamp": "2026-12-17T15:07:48+01:00", "scraped": 400, "new": 7, "relevant": 0, "stored": 504, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 2.3, "relevance_time": 24.7, "total_time": 27.0, "errors": 0}
+{"timestamp": "2026-12-17T16:07:37+01:00", "scraped": 400, "new": 2, "relevant": 0, "stored": 506, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 1.7, "relevance_time": 17.4, "total_time": 19.2, "errors": 0}
