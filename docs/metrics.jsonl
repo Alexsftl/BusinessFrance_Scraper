@@ -1224,3 +1224,4 @@
 {"timestamp": "2026-12-23T10:07:38+01:00", "scraped": 424, "new": 10, "relevant": 1, "stored": 462, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 2.4, "relevance_time": 10.2, "total_time": 13.9, "errors": 0}
 {"timestamp": "2026-12-23T11:07:44+01:00", "scraped": 400, "new": 2, "relevant": 0, "stored": 464, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 2.8, "relevance_time": 1.1, "total_time": 3.9, "errors": 0}
 {"timestamp": "2026-12-23T12:07:27+01:00", "scraped": 400, "new": 3, "relevant": 0, "stored": 467, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 1.8, "relevance_time": 2.6, "total_time": 4.4, "errors": 0}
+{"timestamp": "2026-12-23T13:07:35+01:00", "scraped": 400, "new": 6, "relevant": 2, "stored": 473, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 1.8, "relevance_time": 7.1, "total_time": 11.7, "errors": 0}
