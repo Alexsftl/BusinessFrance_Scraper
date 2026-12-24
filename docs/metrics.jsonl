@@ -1234,3 +1234,4 @@
 {"timestamp": "2026-12-23T20:07:42+01:00", "scraped": 200, "new": 0, "relevant": 0, "stored": 482, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 1.4, "relevance_time": 0.0, "total_time": 1.4, "errors": 0}
 {"timestamp": "2026-12-24T08:07:27+01:00", "scraped": 200, "new": 0, "relevant": 0, "stored": 439, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 0.8, "relevance_time": 0.0, "total_time": 0.9, "errors": 0}
 {"timestamp": "2026-12-24T09:07:29+01:00", "scraped": 400, "new": 1, "relevant": 0, "stored": 440, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 1.9, "relevance_time": 2.5, "total_time": 4.6, "errors": 0}
+{"timestamp": "2026-12-24T10:07:48+01:00", "scraped": 400, "new": 2, "relevant": 1, "stored": 442, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 1.7, "relevance_time": 5.9, "total_time": 8.9, "errors": 0}
