@@ -1291,3 +1291,4 @@
 {"timestamp": "2026-12-30T12:07:24+01:00", "scraped": 240, "new": 1, "relevant": 0, "stored": 265, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 2.2, "relevance_time": 0.6, "total_time": 3.0, "errors": 0}
 {"timestamp": "2026-12-30T13:07:33+01:00", "scraped": 200, "new": 0, "relevant": 0, "stored": 265, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 1.6, "relevance_time": 0.0, "total_time": 1.6, "errors": 0}
 {"timestamp": "2026-12-30T14:07:29+01:00", "scraped": 200, "new": 0, "relevant": 0, "stored": 265, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 1.4, "relevance_time": 0.0, "total_time": 1.4, "errors": 0}
+{"timestamp": "2026-12-30T15:07:28+01:00", "scraped": 242, "new": 2, "relevant": 0, "stored": 267, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 1.8, "relevance_time": 1.2, "total_time": 3.0, "errors": 0}
