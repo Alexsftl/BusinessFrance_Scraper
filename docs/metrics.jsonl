@@ -1301,3 +1301,4 @@
 {"timestamp": "2026-12-31T09:07:33+01:00", "scraped": 216, "new": 3, "relevant": 0, "stored": 236, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 1.9, "relevance_time": 9.5, "total_time": 11.4, "errors": 0}
 {"timestamp": "2026-12-31T10:07:29+01:00", "scraped": 218, "new": 2, "relevant": 1, "stored": 238, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 2.7, "relevance_time": 1.1, "total_time": 5.3, "errors": 0}
 {"timestamp": "2026-12-31T11:07:38+01:00", "scraped": 219, "new": 1, "relevant": 0, "stored": 239, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 1.7, "relevance_time": 0.5, "total_time": 2.2, "errors": 0}
+{"timestamp": "2026-12-31T12:07:44+01:00", "scraped": 200, "new": 0, "relevant": 0, "stored": 239, "unchecked": 0, "initialization_time": 0.0, "scraping_time": 0.7, "relevance_time": 0.0, "total_time": 0.7, "errors": 0}
